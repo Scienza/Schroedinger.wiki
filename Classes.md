@@ -9,7 +9,7 @@ Cf. [Natural units](https://en.wikipedia.org/wiki/Natural_units) for ideas.
 
 ### Basis
 Basis class, refers to the [basis set of the space](https://en.wikipedia.org/wiki/Quantum_state#Basis_states_of_one-particle_systems) where the problem is solved.  
-Currently the basis is _x_, with a mesh `dx` and a box `nbox`, this triggers the 1D numerov solver. 
+Currently the basis is _x_, with a mesh `dx` and a box `nbox`, this triggers the 1D numerov solver. For the moment, that's what is needed, and will be needed for visualization purpose.
 
 One could envisage, in the future,
 - 2D or 3D _**x**_ basis, in spherical symmetry (just a change of angular momentum term in the potential). 
