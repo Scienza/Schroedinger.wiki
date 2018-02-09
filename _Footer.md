@@ -6,8 +6,8 @@ attributi:
 -vector<float> y_values;
 
 metodi:
-~Potentials(File f)  (costruttore)
-~Potentials(vector<float> x_values) (costruttore)
+~Potentials(File f) 
+~Potentials(vector<float> x_values)
 
 -set_x_values(vector<float> x)
 +get_x_values()
