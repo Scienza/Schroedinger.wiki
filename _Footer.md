@@ -13,7 +13,7 @@ metodi:
 +get_x_values()
 +get_y_values()
 
-+eval_func_type_1() //legge l'attributo x_values e setta l'attributo  y_values
++eval_func_type_1()
 ....
 +eval_func_type_n() 
 
