@@ -24,7 +24,7 @@ metodi:
 ***
 
 
-Questa è una progettazione su due piedi di come potrebbe essere strutturata. In questo modo dall'oggetto potential non può essere preso direttamente l'x_values e y_values, se non passando da un metodo apposito, e non può essere settato l'y_values se non tramite gli appositi costruttori o richiamando i metodi per il calcolo (quindi riduci gradi di libertà per evitare trasformazioni anomale, errori, etc etc). Essendo un esempio su due piedi sono sicuro che perdendo qualche minuto in più si possa strutturare in maniera migliore
+Questa è una progettazione su due piedi di come potrebbe essere strutturata. In questo modo dall'oggetto potential non si può accedere direttamente a x_values e y_values (information hiding), se non passando da metodi appositi (qui possono essere effettuate altre operazioni come ad esempio conversioni a runtime etc). Non può essere settato l'y_values se non tramite i costruttori (leggendo i mesh da file, oppure in input attraverso un vettore, o richiamando i metodi per il calcolo quindi una volta testata la correttezza delle funzioni che scrivono y_values si ha più certezza sulla correttezza complessiva dei valori). Essendo un esempio su due piedi sono sicuro che perdendo qualche minuto in più si possa strutturare in maniera migliore
 
 (userò la notazione java per l'esempio)
 In questo modo facendo
