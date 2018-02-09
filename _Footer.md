@@ -9,7 +9,7 @@ metodi:
 ~Potentials(File f) 
 ~Potentials(vector<float> x_values)
 
--set_x_values(vector<float> x)
++set_x_values(vector<float> x)
 +get_x_values()
 +get_y_values()
 
