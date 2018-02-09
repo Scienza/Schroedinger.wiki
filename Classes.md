@@ -28,9 +28,12 @@ of any state for which solution has been found.
 Ideally, one would like the solvers to span some range of energy or quantum numbers, and give back all the eigenstates in that range as vector of (in?) the eigenstate class.
 
 ### Potential
-This class is used to define the particle potential. A potential usually depends on the _quantum numbers_ involved for the definition of the **Basis**.
+This class is used to define the particle potential. A potential usually depends on the _quantum numbers_ involved for the definition of the [**Basis**](#basis).
 A potential in coordinate space depends
 - _coordinate_ (like _x_)
 - _strength and geometry_ (width and depth of a finite well, curvature of harmonic oscillator, eventual offset ...)
 
-It would be ideal the possibility of input both analytically defined potentials, and numerical potential defined on a mesh read from file (the mesh of the potential expression and the calculation has to correspond).
+It is important the possibility of input both analytically defined potentials, and numerical potential defined on a mesh read from file (the mesh of the potential expression and the calculation has to correspond).
+In this way will be possible to act "manually" on the potential, when a GUI will be implemented.
+
+Currently are analytically implemented `finite_well`, `box` and `harmonic_oscillator` potentials.
