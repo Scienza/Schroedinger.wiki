@@ -25,7 +25,7 @@ Questa è una progettazione grezzagrezzagrezza su due piedi di come potrebbe ess
 
 (userò la notazione java per l'esempio)
 In questo modo facendo
-```Potentials p = new Potentials('mesh.txt)```
+```Potentials p = new Potentials('mesh.txt')```
 creerà un oggetto p avente come x_values quelli letti dal file. Facendo poi
 ```p.funct_type_1()```
 , senza quindi passare puntatori a variabili e robe contorte, prende dal suo stesso attributo gli x_values e va a settare gli y_values. Per ottenere i valori calcolati, ad esempio se serve per il solver —>
