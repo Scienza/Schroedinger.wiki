@@ -1,5 +1,6 @@
 ### Gabriele:
-### Classe Potentials
+
+### Prima analisi: classe Potentials
 ```
 attributi: 
 -vector<float> x_values; 
@@ -38,3 +39,7 @@ Calcoliamo quindi gli y_values attraverso:
   
 Con l'approccio OOP non risulta necessario passare puntatori e variabili come accade attualmente: il metodo legge gli x_values, calcola e scrive i risultati in y_values. Essi potranno essere restituiti attraverso il metodo get_ relativo, nel successivo esempio è usato per fornire i valori all'oggetto waveform al fine di confrontare i valori ottenuti:  
 ```waveform.equalsTo ( p.get_y_values() )```
+
+***
+### Seconda analisi: classe Potentials
+A seguito della creazione di una prima classe Potential è emersa la necessità di rivedere il design. L'ideale è utilizzare il Builder design pattern.
