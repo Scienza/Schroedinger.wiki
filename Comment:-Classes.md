@@ -29,7 +29,6 @@ Dall'oggetto che la istanzia si può accedere indirettamente a x_values e y_valu
 
 Al posto di utilizzare un numero indefinito di funzioni hardcoded, può essere opportuno utilizzare un parser di espressioni matematiche open source. [Qui](https://github.com/ArashPartow/math-parser-benchmark-project) ci sono dei benchmark di soluzioni esistenti. 
 
-***
 ### Esempio di utilizzo (sintassi Java)
 Istanzio un oggetto Potentials passando un vettore di x_values:   
 `Potentials p = new Potentials(x_values_extern)`  
