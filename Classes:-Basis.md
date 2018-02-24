@@ -11,6 +11,14 @@ The position can be represented either continuously, **x**, or projected in a di
 
 It might be worth it to implement explicitly this basis combination (this would enable to represent any possible quantum state), or to leave it implicitly. E.g. in the definition of a spherical basis for electron, one automatically knows that the involved quantum numbers are: the radial coordinate **r**, and either the kinetic angular momentum *l* and the spin *s*, or the total angular momentum *j* and parity *π*. This latter provision currently the most commonly used among practitioners.
 
+### Relationship with Potential and solver
+Is difficult to generalise the solver used for a given basis: there are drastic differences between continuous and discrete solvers. A change of continuous basis gives rise to a different Schroedinger equation, i.e. a different differential equation to solve. 
+The potential representation in different basis can be obtained from another basis, via a [change of basis](#change-of-basis). This is particularly useful when having a potential written in a certain coordinate and want to write it in a corresponding discrete basis. This change can be analytically non trivial and hard to solve, if one wants to map continuous basis into another of different dimensions. Sometimes the solution doesn't even exist.
+
+However, sometimes, the reduction is relatively trivial: e.g. when *V(x,y,z)* in cartesian coordinates is given by *f(x) + f(y) + f(z)* the problem can be factorized into 3 independent 1 dimensional problem. Or if the potential is central, as often happens (e.g. Coulomb interaction), the potential could be a function of V(r^2 = x^2+y^2+z^2) and one can smoothly transition between a 1D spherical problem to 3D.
+
+Important note: a deep physical property is that the solution itself, for interacting systems, can break the symmetry of the interaction. In the same way gravitational interaction, which is spherically symmetric, generates non-spherical objects. In other words, even though the mapping is trivial, solving a spherical potential in 1D is not equivalent to solving it in 3D.
+
 ### Continuous basis
 Continuous basis are 
 
