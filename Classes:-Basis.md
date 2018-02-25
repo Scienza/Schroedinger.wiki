@@ -19,7 +19,7 @@ However, sometimes, the reduction is relatively trivial: e.g. when *V(x,y,z)* in
 
 Important note: a deep physical property is that the solution itself, for interacting systems, can break the symmetry of the interaction. In the same way gravitational interaction, which is spherically symmetric, generates non-spherical objects. In other words, even though the mapping is trivial, solving a spherical potential in 1D is not equivalent to solving it in 3D.
 
-### Continuous basis
+## Continuous basis
 Continuous basis are defined as a vector of possible states with continuous cardinality. That is, a particle can be in a state that is superposition of several positions (*x*), and momenta (*k*) coordinates. And in space and momentum space there are an infinite number of configuration.
 
 This implies that when using a continuous basis in a computer code one has to setup the attributes:
@@ -33,6 +33,15 @@ This implies that when using a continuous basis in a computer code one has to se
   - periodic; (matches derivatives of wf)
   - zero edge; (these is the present option _wf[start] = wf[end] = 0_)
 
-### Discrete basis
+## Discrete basis
+The basis can be represented in a discrete set of states. These arise the so--called "quantum numbers". Angular momentum and spin, or parity are commonly represented in a discrete fashion. Group theory is often used to describe the different possible permitted combinations. 
+But is not necessary at this stage to investigate it further. 
+
+Attributes:
+- minimum value
+- maximum value
+- step
 
 # Change of basis
+Discrete basis have often standard way of representation that imply their relationship one with the other. E.g. _l-s_ a. are easily related to _j_ and _parity_. A state with a certain l and spin projection [has total angular momentum _j=l+s_](https://en.wikipedia.org/wiki/Total_angular_momentum_quantum_number). 
+A discrete basis such has 3D harmonic oscillator, has a [notorious shell structure](https://en.wikipedia.org/wiki/Quantum_harmonic_oscillator#Example:_3D_isotropic_harmonic_oscillator). Which is, for certain quantum numbers in the harmonic oscillator basis, a given interval of corresponding angular momentum and spin are allowed.
