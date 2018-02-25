@@ -20,7 +20,18 @@ However, sometimes, the reduction is relatively trivial: e.g. when *V(x,y,z)* in
 Important note: a deep physical property is that the solution itself, for interacting systems, can break the symmetry of the interaction. In the same way gravitational interaction, which is spherically symmetric, generates non-spherical objects. In other words, even though the mapping is trivial, solving a spherical potential in 1D is not equivalent to solving it in 3D.
 
 ### Continuous basis
-Continuous basis are 
+Continuous basis are defined as a vector of possible states with continuous cardinality. That is, a particle can be in a state that is superposition of several positions (*x*), and momenta (*k*) coordinates. And in space and momentum space there are an infinite number of configuration.
+
+This implies that when using a continuous basis in a computer code one has to setup the attributes:
+- array defining the point of the space taken into consideration. This is created using at least three three of these attributes:
+  - "starting" point;
+  - "end" point; (like left and right boundaries)
+  - number of points; (in the case of uniform mesh)
+  - mesh;
+  - type of mesh; (uniform or otherwise)
+- boundary conditions:
+  - periodic; (matches derivatives of wf)
+  - zero edge; (these is the present option _wf[start] = wf[end] = 0_)
 
 ### Discrete basis
 
