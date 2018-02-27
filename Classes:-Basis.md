@@ -53,6 +53,7 @@ In order to easily build the most common configuration is beneficial to setup a 
 
 ...
 
+In order to combine different basis states, could be beneficial to setup that the class Basis, with the given director constructors, is a collection of Base, with the above specifications and attributes for [Continuous](#continuous-basis) and [Discrete](#discrete-basis) basis.
 
 # Change of basis
 Change of basis, is an extremely important feature that allows for the versatility of the code. Changing basis one can break different simmetries, consequently they provide a natural way to study different objects. For example, spherical atoms can be represented in isotropical 3D harmonic oscillator, but deformed molecules needs to consider their characteristic shape by the means of a deformed basis.
