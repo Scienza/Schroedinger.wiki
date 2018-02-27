@@ -54,6 +54,7 @@ In order to easily build the most common configuration is beneficial to setup a 
 - build_1DperiodicXdx (1D position base, periodic boundary conditions, fixed mesh)
 - build_3DsphericalRadialdr (3D spherical radial base, fixed mesh)
 - build_3DsphericalHarmonic (3D spherical isotropic harmonic oscillator)
+
 ...
 
 
