@@ -42,6 +42,12 @@ Attributes:
 - maximum value
 - step
 
-# Change of basis
-Discrete basis have often standard way of representation that imply their relationship one with the other. E.g. _l-s_ a. are easily related to _j_ and _parity_. A state with a certain l and spin projection [has total angular momentum _j=l+s_](https://en.wikipedia.org/wiki/Total_angular_momentum_quantum_number). 
+# Class structure
 A discrete basis such has 3D harmonic oscillator, has a [notorious shell structure](https://en.wikipedia.org/wiki/Quantum_harmonic_oscillator#Example:_3D_isotropic_harmonic_oscillator). Which is, for certain quantum numbers in the harmonic oscillator basis, a given interval of corresponding angular momentum and spin are allowed.
+
+In order to easily build the most common configuration is beneficial to setup a [director->builder design paradigm](https://en.wikipedia.org/wiki/Builder_pattern) with the most common presets.
+
+# Change of basis
+Change of basis, is an extremely important feature that allows for the versatility of the code. Changing basis one can break different simmetries, consequently they provide a natural way to study different objects. For example, spherical atoms can be represented in isotropical 3D harmonic oscillator, but deformed molecules needs to consider their characteristic shape by the means of a deformed basis.
+
+Discrete basis have often standard way of representation that imply their relationship one with the other. E.g. _l-s_ a. are easily related to _j_ and _parity_. A state with a certain l and spin projection [has total angular momentum _j=l+s_](https://en.wikipedia.org/wiki/Total_angular_momentum_quantum_number). 
