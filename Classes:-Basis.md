@@ -42,8 +42,9 @@ Attributes:
 - maximum value
 - step
 
-# Class structure
+# Singleton structure
 A discrete basis such has 3D harmonic oscillator, has a [notorious shell structure](https://en.wikipedia.org/wiki/Quantum_harmonic_oscillator#Example:_3D_isotropic_harmonic_oscillator). Which is, for certain quantum numbers in the harmonic oscillator basis, a given interval of corresponding angular momentum and spin are allowed.
+The singleton design pattern build an object of which a single instance can exist. A specific basis is built of discrete and continuous component, is a singleton.
 
 In order to easily build the most common configuration is beneficial to setup a [director->builder design paradigm](https://en.wikipedia.org/wiki/Builder_pattern) with the most common presets:
 - build_1DnullXdx (1D position base, null boundary conditions, fixed mesh)
