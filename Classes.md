@@ -16,7 +16,7 @@ One could envisage, in the future,
 - 2D or 3D _**x**_ basis in Axial symmetry or Cartesian (solution factorized over multiple coordinates).
 - Harmonic oscillator, Jacobian or other functional basis (this radically changes the solver)
 
-Bare in mind that a good basis state treatment makes a world of difference in the versatility and professionality of the code.
+Bear in mind that a good basis state treatment makes a world of difference in the versatility and professionality of the code.
 
 ### Eigenstate
 Eigenstate class contains the 
