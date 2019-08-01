@@ -1,5 +1,3 @@
-# The Master Plan
-
 Right now Schroedinger is a unique piece of software in search of use cases. 
 Its uniqueness sits on the flexible definition of the basis as Singleton, and OO construction of the Hilbert space (basis) and Hamiltonian (potential). 
 The particle then move in the world constructed above, and this is guaranteed by the Schroedinger solver (Numerov).
