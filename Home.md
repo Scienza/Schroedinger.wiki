@@ -11,4 +11,4 @@ Comment and contribute!
 
 Comments and proposals on footers. Official language is English, but you can use Italian in the comments if you feel more comfortable.
 
-Currently, main development regards [classes](https://github.com/AndreaIdini/Schroedinger/wiki/Classes) implementation.
+Currently, main development regards [classes](https://github.com/AndreaIdini/Schroedinger/wiki/Classes) implementation, following [this plan](https://github.com/Scienza/Schroedinger/wiki/The-Master-Plan).
