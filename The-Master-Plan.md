@@ -86,7 +86,7 @@ An automated tool to analytically calculate the coupling and avoiding most of th
 
 cf. [Ripoche](https://abinitio.triumf.ca/2019/ripoche_SlidesTriumf2019.pdf)
 
-![Plan](https://github.com/Scienza/Schroedinger/blob/dev/Schroedinger1.png)
+![Plan](https://github.com/Scienza/Schroedinger/blob/dev/doc/Schroedinger1.png)
 
 ## [Publication 2] Non Hamiltonian processes
 
@@ -151,4 +151,4 @@ Green function is a power many-body method to describe both stationary and time-
 Currently there is a discussion in the commuinity on how and with which method Green functions can model open systems such as direct and compound nuclear reactions. 
 A comparison between the exact Hamiltonian solutions and a Green function representation will shed light on this discussion potentially resolving in an important physics publication.
 
-![Plan](https://github.com/Scienza/Schroedinger/blob/dev/Schroedinger2.png)
+![Plan](https://github.com/Scienza/Schroedinger/blob/dev/doc/Schroedinger2.png)
